@@ -1,0 +1,28 @@
+name: flutter_player
+description: Flutter app to display client media (images/videos) in a loop by MAC.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: 3.27.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.1
+  video_player: ^2.8.6
+  shared_preferences: ^2.2.2
+  connectivity_plus: ^6.0.5
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.3
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
